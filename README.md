@@ -1,5 +1,5 @@
-# TELOS voor Android
+# DESTOS voor Android
 
-Hier staan alleen de installatiebestanden van de TELOS-testapp. De app zoekt in `version.json` of er een nieuwe versie is.
+Hier staan alleen de installatiebestanden van de DESTOS-testapp. De app zoekt in `version.json` of er een nieuwe versie is.
 
-[Download versie 0.6](https://github.com/tfotopouloswerk-debug/telos-app/raw/main/TELOS-0.6.apk)
+[Download versie 0.7](https://github.com/tfotopouloswerk-debug/telos-app/raw/main/DESTOS-0.7.apk)
